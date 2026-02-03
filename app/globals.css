@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #040407;
+  --bg-cave: #0e0e14;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --accent-gold: #fbbf24;
+  --accent-orange: #f59e0b;
+}
+
+html,
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+/* Custom dark cave scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090d;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fbbf24;
+}
